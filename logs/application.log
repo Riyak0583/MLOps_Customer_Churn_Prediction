@@ -1,0 +1,7 @@
+2026-12-18 15:01:28.807 +05:30 | INFO     | src.data_ingestion:data_ingestion:25 - Data Injestion Completed Successfully with (7043, 21)
+2026-12-18 15:01:28.808 +05:30 | INFO     | src.data_ingestion:data_ingestion:26 - Dataset Columns...Index(['customerID', 'gender', 'SeniorCitizen', 'Partner', 'Dependents',
+       'tenure', 'PhoneService', 'MultipleLines', 'InternetService',
+       'OnlineSecurity', 'OnlineBackup', 'DeviceProtection', 'TechSupport',
+       'StreamingTV', 'StreamingMovies', 'Contract', 'PaperlessBilling',
+       'PaymentMethod', 'MonthlyCharges', 'TotalCharges', 'Churn'],
+      dtype='str')

@@ -5,3 +5,17 @@
        'StreamingTV', 'StreamingMovies', 'Contract', 'PaperlessBilling',
        'PaymentMethod', 'MonthlyCharges', 'TotalCharges', 'Churn'],
       dtype='str')
+2026-12-20 15:48:10.600 +05:30 | INFO     | src.data_ingestion:data_ingestion:30 - Data Ingestion Completed Successfully with (7043, 21)
+2026-12-20 15:48:10.603 +05:30 | INFO     | src.data_ingestion:data_ingestion:31 - Dataset Columns...Index(['customerID', 'gender', 'SeniorCitizen', 'Partner', 'Dependents',
+       'tenure', 'PhoneService', 'MultipleLines', 'InternetService',
+       'OnlineSecurity', 'OnlineBackup', 'DeviceProtection', 'TechSupport',
+       'StreamingTV', 'StreamingMovies', 'Contract', 'PaperlessBilling',
+       'PaymentMethod', 'MonthlyCharges', 'TotalCharges', 'Churn'],
+      dtype='str')
+2026-12-20 15:56:55.631 +05:30 | INFO     | src.data_ingestion:data_ingestion:30 - Data Ingestion Completed Successfully with (7043, 21)
+2026-12-20 15:56:55.632 +05:30 | INFO     | src.data_ingestion:data_ingestion:31 - Dataset Columns...Index(['customerID', 'gender', 'SeniorCitizen', 'Partner', 'Dependents',
+       'tenure', 'PhoneService', 'MultipleLines', 'InternetService',
+       'OnlineSecurity', 'OnlineBackup', 'DeviceProtection', 'TechSupport',
+       'StreamingTV', 'StreamingMovies', 'Contract', 'PaperlessBilling',
+       'PaymentMethod', 'MonthlyCharges', 'TotalCharges', 'Churn'],
+      dtype='str')

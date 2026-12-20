@@ -13,7 +13,7 @@ def data_ingestion():
                                     customer demographics, service usage and billing
                                     information using Machine Learning.
 
-        * Independent Columns(X):   gender, SeniorCitizen, Partner, Dependents,
+        * Independent Columns(X):   Customer_ID,gender, SeniorCitizen, Partner, Dependents,
                                     tenure, PhoneService, MultipleLines,
                                     InternetService, OnlineSecurity, OnlineBackup,
                                     DeviceProtection, TechSupport, StreamingTV,
@@ -25,9 +25,7 @@ def data_ingestion():
         * Model Type            :   Classification
         '''
 
-        df = pd.read_csv(
-            r"C:\MLOps_Customer_Churn_Prediction\data\raw\telco_customer_churn.csv"
-        )
+        df = pd.read_csv(r"C:\MLOps_Customer_Churn_Prediction\data\raw\telco_customer_churn.csv")
 
         logger.info(f'Data Ingestion Completed Successfully with {df.shape}')
         logger.info(f'Dataset Columns...{df.columns}')
